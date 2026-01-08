@@ -1,0 +1,27 @@
+/* Rich Text Content Styles */
+.story-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+    margin: 2rem 0;
+    display: block;
+}
+
+.story-content h2 {
+    font-size: 1.8rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-family: var(--font-sans);
+}
+
+.story-content p {
+    margin-bottom: 1.5rem;
+}
+
+.story-content blockquote {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    font-style: italic;
+    color: var(--text-secondary);
+    margin: 1.5rem 0;
+}
